@@ -1,0 +1,4 @@
+FlightNumber,Status,DelayReason,AssignedPilot,PilotStatus
+AA100,Delayed 4 Hours,Heavy Thunderstorms,Captain Sarah,Approaching Max Legal Flying Hours
+UA250,On Time,None,Captain Mike,Available
+DL412,Delayed 3 Hours,Mechanical Issue,Captain John,Timed Out (Needs Replacement)
